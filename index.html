@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Raman Mobile Accessories</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <img src="images/logo.png" class="logo">
+  <h1>Raman Mobile Accessories</h1>
+  <p>Best Mobile Accessories at Best Price</p>
+
+  <nav>
+    <a href="#">🏠 Home</a>
+    <a href="#products">🛍 Products</a>
+    <a href="cart.html">🛒 Cart</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h2>🔥 Trending Products</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <span class="badge">HOT</span>
+      <img src="images/magsafe.jpg" onclick="viewImage(this.src)">
+      <h3>MagSafe Cover</h3>
+      <p>₹449</p>
+      <button onclick="addToCart('MagSafe Cover',449,'images/magsafe.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <span class="badge new">NEW</span>
+      <img src="images/tyre-speaker.jpg" onclick="viewImage(this.src)">
+      <h3>Tyre Speaker</h3>
+      <p>₹699</p>
+      <button onclick="addToCart('Tyre Speaker',699,'images/tyre-speaker.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/boat-headphone.jpg" onclick="viewImage(this.src)">
+      <h3>Boat Headphones</h3>
+      <p>₹1299</p>
+      <button onclick="addToCart('Boat Headphones',1299,'images/boat-headphone.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/neckband.jpg" onclick="viewImage(this.src)">
+      <h3>Neckband</h3>
+      <p>₹999</p>
+      <button onclick="addToCart('Neckband',999,'images/neckband.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/honor-x9c.jpg" onclick="viewImage(this.src)">
+      <h3>Honor X9C Cover</h3>
+      <p>₹499</p>
+      <button onclick="addToCart('Honor X9C Cover',499,'images/honor-x9c.jpg')">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="about">
+<h2>🏬 About Us</h2>
+<p>
+Raman Mobile Accessories is a trusted wholesaler of premium mobile accessories
+including AirPods, Neckbands, Covers, Glass Guards and Speakers.
+</p>
+<p>
+📍 Shop No. EX-193, Shere Punjab Market,<br>
+Opp. Marwaha Electronics, Phagwara Gate, Jalandhar<br>
+📞 97798-35966
+</p>
+</section>
+
+<!-- FULL IMAGE VIEW -->
+<div id="viewer" onclick="closeView()">
+  <img id="viewerImg">
+</div>
+
+<script src="js/products.js"></script>
+</body>
+</html>
